@@ -1,34 +1,47 @@
 # MKTLabs
 
-An English-language, static research journal prepared for GitHub Pages.
-No hosting account or paid service is required to edit it.
+**Questions first. Evidence next.**
 
-## Preview
+A personal, noncommercial research journal exploring futures markets, with a particular focus on Nasdaq-100 futures (NQ).
 
-Open `index.html` in a browser. The site uses relative links and system fonts,
-so it also works offline. There are no external scripts, tracking services,
-accounts, or build dependencies.
+[Visit MKTLabs](https://lorenzoaltamonte.github.io/MKTLabs/)
 
-## Publish later
+## About
 
-1. Sign in to GitHub and create a public repository named `YOUR-USERNAME.github.io`, replacing YOUR-USERNAME with your actual GitHub username.
-2. Upload the contents of this folder into the repository root, not the enclosing folder. Keep `notes` as a subfolder.
-3. Open repository Settings, then Pages. Under Build and deployment choose Deploy from a branch, branch main, folder / (root), then Save.
-4. Open the published address shown by GitHub once deployment succeeds.
+I'm **Lorenzo Altamonte**, a high school student studying finance and marketing. My interest in financial markets began when I was around 13 or 14.
 
-Publish only the website folder, not the surrounding research workspace.
-It deliberately contains no raw exchange datasets, credentials, or account details.
+I created MKTLabs to conduct and share studies, document my learning, and make the reasoning behind each experiment visible. The journal includes questions, observations, methods, results, and lessons from ideas that fail.
 
-## Edit
+## Research interests
 
-- `index.html`: home page, research index, method, and about.
-- `styles.css`: shared visual appearance and responsive layouts.
-- `notes/testing-without-lookahead.html`: the initial methodology note, drafted for review.
+- Futures market behaviour, especially NQ.
+- Price, volume, order flow, and market context.
+- Opening ranges, volume bars, and VWAP.
+- Systematic trading ideas and their limitations.
+- Machine learning, neural networks, and meta-labeling.
 
-For a new study, create another HTML page under `notes` and add a real link on
-the home page. Report original hypotheses, methods, limitations, and results
-only after reviewing their source evidence. Do not treat exploratory findings
-or retrospectively selected patterns as validated trading performance.
+## Methodology
 
-Code and article licensing have not been selected yet. Public visibility alone
-does not grant a general reuse license; choose one explicitly before inviting reuse.
+The research framework includes historical analysis across multiple years where data coverage permits, chronological development and validation samples, and untouched out-of-sample evaluation. Depending on the question and available data, studies may incorporate:
+
+- Checks for look-ahead bias and data leakage.
+- Permutation tests and comparisons with chance baselines.
+- Stress tests for costs, execution assumptions, and parameter sensitivity.
+- Monte Carlo simulations of drawdowns and alternative outcome paths.
+- Walk-forward evaluation and prospective paper testing.
+- Machine learning and meta-labeling evaluated against simple baselines.
+
+Each study identifies the methods actually used, its data coverage, assumptions, and limitations. Exploratory findings and simulations do not establish that a strategy will remain profitable.
+
+## Current status
+
+The journal currently contains an introductory methodology note. Earlier experiments are being reviewed before their results are published.
+
+## Connect
+
+- [Website](https://lorenzoaltamonte.github.io/MKTLabs/)
+- [Instagram — @lolloalta_](https://www.instagram.com/lolloalta_/)
+
+---
+
+Educational research. No personalized investment advice or guarantee of future performance.
