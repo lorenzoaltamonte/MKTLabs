@@ -4,7 +4,7 @@
   <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
   <title>MKTLabs — Research journal</title>
   <meta name="description" content="MKTLabs is Lorenzo Altamonte's personal research journal on futures markets, with a particular focus on Nasdaq-100 futures (NQ).">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=20261204-profile-method">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -15,14 +15,35 @@
   <h1>Questions first.<br><em>Evidence next.</em></h1>
   <div class="hero-bottom"><p>I'm Lorenzo Altamonte, a high school student studying finance and marketing. At MKTLabs, I investigate futures markets, with a particular focus on Nasdaq-100 futures (NQ).</p><a class="button" href="#research">Explore the journal</a></div>
 </section>
+<section class="about section wrap" id="about" aria-labelledby="about-title">
+  <span class="eyebrow">Behind MKTLabs</span>
+  <div class="about-grid">
+    <div><h2 id="about-title">Lorenzo Altamonte</h2><p class="about-subtitle">Finance &amp; marketing student.<br>Curious about markets since my early teens.</p><a class="social-link" href="https://www.instagram.com/lolloalta_/" target="_blank" rel="noopener noreferrer" aria-label="Lorenzo on Instagram, opens in a new tab">Instagram · @lolloalta_</a></div>
+    <div><p>My interest in financial markets began when I was around 13 or 14. I'm now studying finance and marketing in high school, and I created MKTLabs as a place to conduct and share my research.</p><p>I study futures markets, especially Nasdaq-100 futures (NQ), through historical data, price behaviour, volume, and order flow.</p><p>This is my open research notebook: a place for questions, experiments, results, and the lessons from ideas that fail. The project is personal and noncommercial.</p></div>
+  </div>
+</section>
 <section class="research section wrap" id="research" aria-labelledby="research-title">
   <div class="section-heading"><h2 id="research-title">The research journal</h2><span class="secondary">Methods, observations &amp; experiments</span></div>
   <a class="entry" href="notes/testing-without-lookahead.html"><div><span class="tag">Methodology</span><h3>Testing a trading idea without looking ahead</h3><p>Separate what was known at the signal from what happened afterwards. A starting framework for reviewing every study in this journal.</p></div><div class="entry-meta">Research note<br><span>December 4, 2026</span><span class="entry-link">Read the note</span></div></a>
   <div class="upcoming"><span class="eyebrow">On the research desk</span><p>Volume bars. Opening ranges. VWAP. Order flow.</p><span class="secondary">Earlier experiments in these areas are being reviewed. No performance results are published here yet.</span></div>
 </section>
-<section class="method section" id="method"><div class="wrap method-grid"><div><span class="eyebrow">The approach</span><h2>A result is only as useful<br>as the test behind it.</h2><p>Each empirical study should make its assumptions and limitations visible, so readers can judge the evidence for themselves.</p></div><dl><div><dt>Define the question</dt><dd>Specify the signal, the available information, and the outcome before evaluating performance.</dd></div><div><dt>Keep time in order</dt><dd>Use only information available at the decision. Reserve later periods for an untouched evaluation.</dd></div><div><dt>Report the whole picture</dt><dd>Include failed ideas, costs, data gaps, and sensitivity to reasonable changes in the rules.</dd></div><div><dt>Make the work inspectable</dt><dd>Share definitions and reviewed code where possible, with clear limits on what can be reproduced.</dd></div></dl></div></section>
-<section class="about section wrap" id="about"><span class="eyebrow">Behind MKTLabs</span><div class="about-grid"><div><h2>Lorenzo Altamonte</h2><p class="about-subtitle">Student. Market enthusiast.<br>Always asking questions.</p><a class="social-link" href="https://www.instagram.com/lolloalta_/" target="_blank" rel="noopener noreferrer" aria-label="Lorenzo on Instagram, opens in a new tab">Instagram · @lolloalta_</a></div><div><p>My interest in financial markets began when I was around 13 or 14. I'm now studying finance and marketing in high school, and I created MKTLabs as a place to conduct and share my research.</p><p>I focus on futures, especially NQ, exploring price behaviour, order flow, volume, and trading ideas through data and observation.</p><p>This is a personal, noncommercial research journal. I want to document the process as well as the results: the questions, the tests, the mistakes, and what I learn along the way.</p><p class="secondary">These notes are educational research, not personalized investment advice or a promise of future performance.</p></div></div></section>
+<section class="method section" id="method" aria-labelledby="method-title">
+  <div class="wrap method-grid">
+    <div class="method-intro"><span class="eyebrow">Research methodology</span><h2 id="method-title">From an observation<br>to a testable idea.</h2><p>My research framework combines historical analysis, statistical testing, and forward observation to investigate whether a market behaviour survives a more demanding test.</p><p>Each report specifies the data available, the procedures actually performed, and the limits of its conclusions. Exploratory notes may cover only part of this framework.</p><p class="secondary">Machine learning, neural networks, and meta-labeling are areas of investigation. Their inclusion here does not imply that a validated model or profitable strategy has been established.</p><a class="social-link" href="notes/testing-without-lookahead.html">Read the note on look-ahead bias</a></div>
+    <dl>
+      <div><dt>Historical data &amp; separate samples</dt><dd>Where coverage permits, examine multiple years and different market conditions. Split data chronologically into development, validation, and an untouched out-of-sample test. Document contracts, rollovers, sessions, and gaps.</dd></div>
+      <div><dt>Information available at the decision</dt><dd>Build signals and features from the past only. Fit preprocessing on training data. Purge training events whose outcome windows overlap evaluation periods, with a separation gap where needed. Define execution timing before measuring results.</dd></div>
+      <div><dt>Permutation tests &amp; chance baselines</dt><dd>Compare a chosen statistic with suitable randomized alternatives under an explicit null hypothesis. Preserve time dependence through an appropriate design, such as block-based randomization where justified, and account for repeated strategy searches.</dd></div>
+      <div><dt>Stress tests &amp; sensitivity</dt><dd>Challenge results with higher fees, spread, slippage, delayed entries, parameter changes, and different market regimes. Examine whether a finding depends on a few trades or unusually favourable execution.</dd></div>
+      <div><dt>Monte Carlo simulation</dt><dd>Simulate alternative paths under stated assumptions to study drawdowns, losing streaks, and uncertainty. Where justified, resample blocks of trades or days to retain dependence. Simulated probabilities remain conditional on the data and model assumptions.</dd></div>
+      <div><dt>Walk-forward evaluation</dt><dd>Develop or train on an earlier window, freeze the rules, and evaluate on the next unseen window. Move forward in time and report the combined forward results, alongside an untouched final test where available.</dd></div>
+      <div><dt>Machine learning &amp; neural networks</dt><dd>Investigate whether features known at the signal can identify useful market context. Compare models with simple baselines; select features, architectures, and thresholds within development and validation data. Check probability calibration when reporting probabilities.</dd></div>
+      <div><dt>Meta-labeling</dt><dd>Begin with a separately defined signal. Train a secondary model to estimate whether that candidate meets a predefined outcome, such as reaching a target before a stop within a time limit. Evaluate its filtering benefit on unseen data after costs.</dd></div>
+      <div><dt>Paper testing &amp; reproducibility</dt><dd>Observe frozen rules prospectively in simulation and log every eligible signal, execution assumption, and deviation. Compare this with historical expectations. Share reviewed code and methods where possible; paper fills can differ from live execution.</dd></div>
+    </dl>
+  </div>
+</section>
 </main>
-<footer class="wrap footer"><span>MKTLabs</span><span>Independent work. Transparent methods.</span><a href="#main">Back to top</a></footer>
+<footer class="wrap footer"><span>MKTLabs · Lorenzo Altamonte</span><span>Educational research. No guarantee of future performance.</span><a href="#main">Back to top</a></footer>
 </body>
 </html>
