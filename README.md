@@ -35,7 +35,7 @@ Each study identifies the methods actually used, its data coverage, assumptions,
 
 ## Current status
 
-The journal currently contains an introductory methodology note. Earlier experiments are being reviewed before their results are published.
+The journal contains a research methodology page and its first independent working paper: [From ICT Concepts to Testable Rules](https://lorenzoaltamonte.github.io/MKTLabs/ict-study.html). The paper is a retrospective evidence audit, version 0.1, with a downloadable PDF and companion package. It is not peer reviewed. Further experiments are being reviewed before publication.
 
 ## Connect
 
